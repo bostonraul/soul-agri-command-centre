@@ -1,0 +1,617 @@
+{
+ "source": "https://www.ceres-cert.de/docs/transfer/EUCustomerList.xlsx",
+ "retrieved": "2026-11-26",
+ "country": "Uganda",
+ "rows": [
+  {
+   "operator_no": "CE-201960",
+   "name": "Ankole Coffee Producers Cooperative Union Limited (ACPCU Ltd.)",
+   "town": "Bushenyi, Kabwohe",
+   "certificate_no": "UG-BIO-140.800-0000002.2026.002",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2028-01-31",
+   "members": null
+  },
+  {
+   "operator_no": "CE-201962",
+   "name": "Bufumbo Organic Farmers Cooperative Society Ltd.",
+   "town": "Mbale",
+   "certificate_no": "UG-BIO-140.800-0003041.2026.003",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-07-31",
+   "members": 905
+  },
+  {
+   "operator_no": "CE-201963",
+   "name": "Bukonzo Organic Farmers Cooperative Union Ltd.",
+   "town": "Kinyamaseki",
+   "certificate_no": "UG-BIO-140.800-0000374.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2027-01-31",
+   "members": null
+  },
+  {
+   "operator_no": "CE-201968",
+   "name": "Kawacom Uganda Limited",
+   "town": "Nantabulirwa",
+   "certificate_no": "UG-BIO-140.800-0000016.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": null
+  },
+  {
+   "operator_no": "CE-201974",
+   "name": "United Organic Coffee Growers Ltd.",
+   "town": "Boyobo",
+   "certificate_no": "UG-BIO-140.800-0024079.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 355
+  },
+  {
+   "operator_no": "CE-202079",
+   "name": "Tambiisa (U) Ltd.",
+   "town": "Lugga Zone, Wakiso",
+   "certificate_no": "UG-BIO-140.800-0000051.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2027-09-30",
+   "members": null
+  },
+  {
+   "operator_no": "CE-202562",
+   "name": "Latitude Trade Company Ltd.",
+   "town": "Kamwokya",
+   "certificate_no": "UG-BIO-140.800-0007361.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2027-02-28",
+   "members": null
+  },
+  {
+   "operator_no": "CE-204020",
+   "name": "FRUTRAC LIMITED",
+   "town": "Manyangwa",
+   "certificate_no": "UG-BIO-140.800-0021583.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-09-30",
+   "members": null
+  },
+  {
+   "operator_no": "CE-204467",
+   "name": "Kike Tropical Fruits Ltd.",
+   "town": "Kakooge Town council",
+   "certificate_no": "UG-BIO-140.800-0000021.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": null
+  },
+  {
+   "operator_no": "CE-204725",
+   "name": "African Trade Winds Limited",
+   "town": "Nakawa",
+   "certificate_no": "UG-BIO-140.800-0000055.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": null
+  },
+  {
+   "operator_no": "CE-205125",
+   "name": "GUMUTINDO Coffee Cooperative Enterprise Limited",
+   "town": "Mbale",
+   "certificate_no": "UG-BIO-140.800-0000045.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2027-02-28",
+   "members": null
+  },
+  {
+   "operator_no": "CE-206153",
+   "name": "Biofresh Limited",
+   "town": "Kasangati",
+   "certificate_no": "UG-BIO-140.800-0000004.2026.004",
+   "category": "A, D, G",
+   "status": "Certified",
+   "valid_until": "2027-09-30",
+   "members": null
+  },
+  {
+   "operator_no": "CE-208032",
+   "name": "Bubandi Integrated Cocoa Farmers Association",
+   "town": "Bubandi",
+   "certificate_no": "UG-BIO-140.800-0018223.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 1942
+  },
+  {
+   "operator_no": "CE-208698",
+   "name": "Kike Organic Pineapple Farmers´ Association",
+   "town": "Kikyusa",
+   "certificate_no": "UG-BIO-140.800-0000037.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-03-31",
+   "members": 12
+  },
+  {
+   "operator_no": "CE-208756",
+   "name": "Winners Organic Mixed Farmers Association",
+   "town": "Kampala",
+   "certificate_no": "UG-BIO-140.800-0000032.2026.004",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 218
+  },
+  {
+   "operator_no": "CE-208848",
+   "name": "Tambiisa Rwenzori Organic Vanilla Farmers Cooperative Society Limited",
+   "town": "",
+   "certificate_no": "UG-BIO-140.800-0000058.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-09-30",
+   "members": null
+  },
+  {
+   "operator_no": "CE-209228",
+   "name": "Runyinya Cooperative Society Limited",
+   "town": "Katunguru, Runyinya Kyabugimbi",
+   "certificate_no": "UG-BIO-140.800-0011945.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2028-01-31",
+   "members": 410
+  },
+  {
+   "operator_no": "CE-209229",
+   "name": "Bwoma Growers Cooperative Society Limited",
+   "town": "Sabagabo Musale-Shema,Ankole",
+   "certificate_no": "UG-BIO-140.800-0005440.2025.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-11-30",
+   "members": 273
+  },
+  {
+   "operator_no": "CE-209231",
+   "name": "Rwampara Coffee Farmers Cooperative Society Limited",
+   "town": "Buteraniro",
+   "certificate_no": "UG-BIO-140.800-0017619.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 150
+  },
+  {
+   "operator_no": "CE-209232",
+   "name": "Rwebijunjure Kwetungura Cooperative Society Limited",
+   "town": "",
+   "certificate_no": "UG-BIO-140.800-0011344.2026.002",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": null
+  },
+  {
+   "operator_no": "CE-209233",
+   "name": "Kyeibare Growers Cooperative Society Limited",
+   "town": "Kyeibare Mul Mumyoka, Gomb. Mumyoka, Shema",
+   "certificate_no": "UG-BIO-140.800-0007339.2026.004",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 1278
+  },
+  {
+   "operator_no": "CE-209234",
+   "name": "Nkanga Tuhurukire Growers Cooperative Society Limited",
+   "town": "Nyabubare",
+   "certificate_no": "UG-BIO-140.800-0007150.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2028-01-31",
+   "members": 446
+  },
+  {
+   "operator_no": "CE-209236",
+   "name": "Nyibingo Cooperative Society Limited",
+   "town": "Nyibingo Kyabugimbi Igara",
+   "certificate_no": "UG-BIO-140.800-0011446.2026.002",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 650
+  },
+  {
+   "operator_no": "CE-209237",
+   "name": "Kyangundu Growers Cooperative Society Limited",
+   "town": "Kyangundu, Mul. Sabawali, Gomb. Sabawali",
+   "certificate_no": "UG-BIO-140.800-0003718.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 940
+  },
+  {
+   "operator_no": "CE-209328",
+   "name": "Katajo Twimukire Growers Cooperative Society Limited",
+   "town": "Ntungamo",
+   "certificate_no": "UG-BIO-140.800-0012992.2026.004",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 546
+  },
+  {
+   "operator_no": "CE-209329",
+   "name": "Rushoroza Bekiza Growers Co-Operative Society Limited",
+   "town": "Rushoroza, Muluka Mumyoka, Gomb. Sabawali, Igara, Ankole",
+   "certificate_no": "UG-BIO-140.800-0013337.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 487
+  },
+  {
+   "operator_no": "CE-209332",
+   "name": "Kajunju Abahambani Growers Cooperative Society Limited",
+   "town": "Kajunju Mul. Kajunju Kyabugimbi",
+   "certificate_no": "UG-BIO-140.800-0006728.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2028-02-29",
+   "members": 672
+  },
+  {
+   "operator_no": "CE-209333",
+   "name": "Abateganda Ntungamo Growers Cooperative Society Limited",
+   "town": "Ntungamo",
+   "certificate_no": "UG-BIO-140.800-0004673.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 1353
+  },
+  {
+   "operator_no": "CE-209334",
+   "name": "Kabura Kwekuza Growers Cooprative Society Limited",
+   "town": "Bushenyi",
+   "certificate_no": "UG-BIO-140.800-0011947.2026.002",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2028-01-31",
+   "members": 484
+  },
+  {
+   "operator_no": "CE-209335",
+   "name": "Bitooma Twimukye Cooperative Society Limited",
+   "town": "Bitooma",
+   "certificate_no": "UG-BIO-140.800-0017894.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-03-31",
+   "members": 207
+  },
+  {
+   "operator_no": "CE-209337",
+   "name": "Bikungu United Farmers Cooperative Society Limited",
+   "town": "Bikungu Trading Centre",
+   "certificate_no": "UG-BIO-140.800-0017793.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 175
+  },
+  {
+   "operator_no": "CE-209339",
+   "name": "Kiyaga Farmers Cooperative Society Limited",
+   "town": "Ntungamo",
+   "certificate_no": "UG-BIO-140.800-0013180.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 254
+  },
+  {
+   "operator_no": "CE-209342",
+   "name": "Kibaruko Kwezirika Growers Co-Operative Society Limited",
+   "town": "Kibaruko, Muluka Mumyuka, Kajara, Ankole",
+   "certificate_no": "UG-BIO-140.800-0014021.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 801
+  },
+  {
+   "operator_no": "CE-209343",
+   "name": "Kigarama Growers Cooperative Society Limited",
+   "town": "Mbarara",
+   "certificate_no": "UG-BIO-140.800-0011951.2026.002",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 480
+  },
+  {
+   "operator_no": "CE-209344",
+   "name": "Nyakahita Muhirwa Growers Co-Operative Society Limited",
+   "town": "Nyakahita, Muruka, Musala, Gomborora, Sabawari, Igara",
+   "certificate_no": "UG-BIO-140.800-0013259.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 945
+  },
+  {
+   "operator_no": "CE-209345",
+   "name": "Katenga Omunjoki Growers Co-Operative Society Limited",
+   "town": "Katenga, Mulika, Sabawali, Ankole",
+   "certificate_no": "UG-BIO-140.800-0018632.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-03-31",
+   "members": 707
+  },
+  {
+   "operator_no": "CE-209346",
+   "name": "Kiyora Growers Cooperative Society Limited",
+   "town": "Kiyora Ntungamo, Rwampara",
+   "certificate_no": "UG-BIO-140.800-0011948.2026.002",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2028-01-31",
+   "members": 336
+  },
+  {
+   "operator_no": "CE-209349",
+   "name": "Rukarango Mwezirkye Co-Operative Society Limited",
+   "town": "Kibatsi",
+   "certificate_no": "UG-BIO-140.800-0012993.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 177
+  },
+  {
+   "operator_no": "CE-209459",
+   "name": "Buganikere Integrated Craft Cocoa Farmers Association",
+   "town": "Buganikere Ward",
+   "certificate_no": "UG-BIO-140.800-0021386.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 1833
+  },
+  {
+   "operator_no": "CE-209461",
+   "name": "Ntotoro Integrated Cocoa Farmers Association",
+   "town": "Ntotoro",
+   "certificate_no": "UG-BIO-140.800-0022728.2026.003",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 1050
+  },
+  {
+   "operator_no": "CE-209467",
+   "name": "Nkore Rural Coffee Producer Association",
+   "town": "Kitagata",
+   "certificate_no": "UG-BIO-140.800-0003432.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-10-31",
+   "members": 1912
+  },
+  {
+   "operator_no": "CE-209470",
+   "name": "Igara Rural Coffee Producer Association",
+   "town": "Katonya",
+   "certificate_no": "UG-BIO-140.800-0007335.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-10-31",
+   "members": 1405
+  },
+  {
+   "operator_no": "CE-209566",
+   "name": "Kinkizi West Coffee Producer Association",
+   "town": "Kanyantorogo",
+   "certificate_no": "UG-BIO-140.800-0007489.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-12-31",
+   "members": 1926
+  },
+  {
+   "operator_no": "CE-209905",
+   "name": "KYONDO FARMERS COOPERATIVE SOCIETY LTD.",
+   "town": "Kasese",
+   "certificate_no": "UG-BIO-140.800-0017226.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 1179
+  },
+  {
+   "operator_no": "CE-209911",
+   "name": "RWENZORI FARMERS MARKETING COOPERATIVE SOCIETY LTD.",
+   "town": "Kyarumba",
+   "certificate_no": "UG-BIO-140.800-0021582.2026.002",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 1095
+  },
+  {
+   "operator_no": "CE-209955",
+   "name": "ASWA I UNITED SESAME FARMERS' ASSOCIATION",
+   "town": "Central Parish",
+   "certificate_no": "UG-BIO-140.800-0014627.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2026-11-30",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210015",
+   "name": "Nam-Aringa Sesame Farmers` Association",
+   "town": "Paibony Parish",
+   "certificate_no": "UG-BIO-140.800-0017802.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210016",
+   "name": "Mucwini Sesame Farmers` Association",
+   "town": "Yepa Parish",
+   "certificate_no": "UG-BIO-140.800-0020357.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-04-27",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210017",
+   "name": "Lagoro Hill Sesame Farmers` Association",
+   "town": "Laber Parish",
+   "certificate_no": "UG-BIO-140.800-0020347.2026.001",
+   "category": "A",
+   "status": "Certified",
+   "valid_until": "2027-05-04",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210071",
+   "name": "Binyiny Organic coffee farmers association",
+   "town": "Kween",
+   "certificate_no": "UG-BIO-140.800-0021419.2026.002",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-05-19",
+   "members": 1658
+  },
+  {
+   "operator_no": "CE-210073",
+   "name": "Sipi falls Organic farmers association",
+   "town": "Sipi",
+   "certificate_no": "UG-BIO-140.800-0016777.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210074",
+   "name": "Kongasis Organic coffee farmers association",
+   "town": "Bukwo",
+   "certificate_no": "UG-BIO-140.800-0021493.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-05-27",
+   "members": 1450
+  },
+  {
+   "operator_no": "CE-210075",
+   "name": "Kaserem Organic coffee farmers association",
+   "town": "Kaserem",
+   "certificate_no": "UG-BIO-140.800-0022255.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-05-20",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210076",
+   "name": "Kaptanya Organic coffee farmers association",
+   "town": "Kaptanya",
+   "certificate_no": "UG-BIO-140.800-0015462.2026.001",
+   "category": "D",
+   "status": "Certified",
+   "valid_until": "2026-12-31",
+   "members": 1797
+  },
+  {
+   "operator_no": "CE-210252",
+   "name": "Abanga Coffee Farmers Association",
+   "town": "Abanga",
+   "certificate_no": "UG-BIO-140.800-0021690.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 1990
+  },
+  {
+   "operator_no": "CE-210253",
+   "name": "Maliba Rural Coffee Farmer`s Association",
+   "town": "Maliba Town council",
+   "certificate_no": "UG-BIO-140.800-0021584.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210256",
+   "name": "Ndhew-Atego Coffee Farmers Association",
+   "town": "Nebbi Town",
+   "certificate_no": "UG-BIO-140.800-0022051.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 1847
+  },
+  {
+   "operator_no": "CE-210257",
+   "name": "Jangokoro Coffee Farmers Association",
+   "town": "Zombo",
+   "certificate_no": "UG-BIO-140.800-0022724.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 2000
+  },
+  {
+   "operator_no": "CE-210258",
+   "name": "Erussi United Coffee Farmers Association",
+   "town": "Erussi",
+   "certificate_no": "UG-BIO-140.800-0021588.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 1848
+  },
+  {
+   "operator_no": "CE-210259",
+   "name": "Paidha Coffee Farmers Association",
+   "town": "Paidha",
+   "certificate_no": "UG-BIO-140.800-0021590.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-08-31",
+   "members": 1962
+  },
+  {
+   "operator_no": "CE-210261",
+   "name": "Ihandiro coffee farmer's association",
+   "town": "Ihandiro",
+   "certificate_no": "UG-BIO-140.800-0022725.2026.001",
+   "category": "A, D",
+   "status": "Certified",
+   "valid_until": "2027-09-30",
+   "members": 2000
+  }
+ ]
+}

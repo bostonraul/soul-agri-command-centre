@@ -1,0 +1,21 @@
+{
+ "date": "2026-11-27",
+ "mode": "monthly (offline)",
+ "actions": [
+  {
+   "level": "medium",
+   "text": "ASWA I United Sesame Farmers' Association: EU certificate ends in 3 days"
+  },
+  {
+   "level": "medium",
+   "text": "Nam-Aringa Sesame Farmers' Association: EU certificate ends in 34 days"
+  }
+ ],
+ "notes": [
+  "USDA profile checks skipped (offline): 176 NOP IDs not re-checked.",
+  "USDA export not downloaded automatically: export Uganda from the Organic Integrity Database by hand into data/source/usda_nop_uganda.xlsx so new entrants are caught."
+ ],
+ "eu_operators": 61,
+ "register_suppliers": 8,
+ "nop_ids_checked": 0
+}

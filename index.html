@@ -155,6 +155,17 @@ details.lb dl{margin:0;padding:0 12px 12px;display:grid;gap:4px}details.lb dt{fo
 details.ax summary{cursor:pointer;list-style:none}details.ax summary h2{display:inline}details.ax summary::after{content:" ▾";color:var(--cy)}details.ax[open] summary::after{content:" ▴"}details.ax summary::-webkit-details-marker{display:none}
 .lbl{border-color:rgba(78,240,160,.5);margin-top:12px}.lbl:hover,.lbl:focus-visible{border-color:var(--ok);box-shadow:0 0 22px rgba(78,240,160,.3)}
 .src a{color:var(--cy)}
+.h3{font:700 19px Rajdhani,sans-serif;color:var(--cy);margin:20px 0 6px}
+.gt{margin:4px 0 18px;padding:14px;border-radius:12px;background:rgba(4,16,28,.55);border:1px solid var(--line)}
+.gx{position:relative;height:18px;margin-left:calc(min(34%,260px) + 10px);font-size:12px;color:var(--mut)}.gx span{position:absolute;transform:translateX(-50%)}.gx span:first-child{transform:none}.gx span:last-child{transform:translateX(-100%)}
+.gr{display:grid;grid-template-columns:min(34%,260px) 1fr;gap:10px;align-items:center;margin:6px 0}
+.gl{font-size:13.5px;line-height:1.25}
+.gb{position:relative;height:14px;border-radius:7px;background:rgba(59,227,255,.07)}
+.gb i{position:absolute;top:0;bottom:0;border-radius:7px;background:linear-gradient(90deg,#1aa7c4,var(--cy));box-shadow:0 0 8px rgba(59,227,255,.4)}
+.gb em{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ok);box-shadow:0 0 6px var(--ok)}
+.rv{margin:12px 0 0;font-size:14px;color:var(--ok)}
+details.rc{margin-top:14px}
+@media(max-width:600px){.gr{grid-template-columns:1fr;gap:3px}.gx{margin-left:0}#reg td[data-l="#"]{display:none}}
 </style>
 </head>
 <body>
@@ -613,7 +624,7 @@ function unit(v){
   const co=a=>a.map(c=>`<div class="co"><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div>`).join("");
   app.innerHTML=`<div class="wrap">
   <div class="bar"><a class="btn" href="#home">◂ All units</a><div class="ctl"><a class="btn" href="#${prev.id}" aria-label="Previous unit: ${esc(prev.name)}">◂ Prev</a><a class="btn" href="#${next.id}" aria-label="Next unit: ${esc(next.name)}">Next ▸</a></div></div>
-  <header class="hd"><div><h1>${esc(v.name)}</h1><p>${esc(v.short)}</p></div><div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">${LINKS[v.id]?`<a class="btn" href="#fertiliser">Compared with synthetic fertiliser ▸</a>`:""}${LBL_LINK[v.id]?`<a class="btn" href="#labels/${encodeURIComponent(LBL_LINK[v.id])}">Premium labels ▸</a>`:""}${chip(v.st)}</div></header>
+  <header class="hd"><div><h1>${esc(v.name)}</h1><p>${esc(v.short)}</p></div><div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">${LINKS[v.id]?`<a class="btn" href="#fertiliser">Compared with synthetic fertiliser ▸</a>`:""}${LBL_LINK[v.id]?`<a class="btn" href="#labels/${encodeURIComponent(LBL_LINK[v.id])}">Premium labels ▸</a>`:""}${REG[v.id]?`<button class="btn" type="button" onclick="document.getElementById('reg').scrollIntoView({behavior:'smooth'})">Path to revenue ▾</button>`:""}${chip(v.st)}</div></header>
   ${v.kpi?`<div class="kpis">${v.kpi.map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("")}</div>`:""}
   ${v.syn?`<div class="two"><section class="panel"><h2>What syntropic farming is</h2><p>${esc(v.syn)}</p><p class="src">Soul Agri design: 800 plants per acre in six layers, ~64% biomass trees feeding ~36% productive crops.</p></section>
   <section class="panel"><h2>Where the land goes</h2><div class="bars">${v.land.map(r=>`<div class="br"><span>${esc(r[0])}</span><span class="tr"><i class="${r[0].startsWith("Not")?"m":"g"}" style="width:${(r[1]/2619*100).toFixed(1)}%"></i></span><em>${esc(r[2])} ac</em></div>`).join("")}</div>
@@ -629,6 +640,7 @@ function unit(v){
   ${v.layers?`<section class="sec panel"><h2>What grows on each acre</h2><p class="mut" style="margin:-6px 0 12px;font-size:14px">Six layers plus line crops, 800 plants per acre: 288 productive from 13 species, 512 biomass. Plants per acre are design figures; output figures are for the full 2,619 acres at peak.</p><div class="scroll"><table class="ly"><thead><tr><th>Layer</th><th>Species</th><th>Plants / acre</th><th>Output and timing</th></tr></thead><tbody>${v.layers.map(r=>`<tr><td data-l="Layer">${esc(r[0])}</td><td data-l="Species">${esc(r[1])}</td><td class="n" data-l="Plants / acre">${esc(r[2])}</td><td data-l="Output">${esc(r[3])}</td></tr>`).join("")}</tbody></table></div></section>`:""}
   ${v.build?`<section class="sec panel"><h2>How we've structured it</h2><div class="bld">${v.build.map(x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("")}</div></section>`:""}
   ${v.gaps?`<section class="sec panel" style="border-color:rgba(255,143,122,.45)"><h2 style="color:var(--idea)">Data gaps to check</h2><ul class="gp">${v.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>${v.id==="farm"?`<p class="src">A block-wise register from the Verdnt ERP or field census (block, acres, planting date, plants by layer, survival %) would close most of these.</p>`:""}</section>`:""}
+  ${regSection(v)}
   <section class="sec"><h2>Competitors</h2><div class="two"><div class="panel"><span class="flag">India</span><div class="comp">${co(v.india)}</div></div><div class="panel"><span class="flag">Uganda & East Africa</span><div class="comp">${co(v.uganda)}</div></div></div></section>
   <section class="sec"><h2>Value chain & key players</h2><div class="chain">${v.chain.map(s=>`<div class="stg"><h3>${esc(s[0])}</h3><div class="pl">${s[1].map(p=>`<i>${esc(p)}</i>`).join("")}</div></div>`).join("")}</div></section>
   <section class="sec"><h2>Possible path</h2><div class="wb"><div class="fig" id="fig"><svg aria-label="Whiteboard sketch of the possible path"></svg></div>
@@ -735,6 +747,139 @@ function labels(sel){
   prod.onclick=e=>{const b=e.target.closest("button");if(!b)return;cur.p=LAB.CATS.find(x=>x.cat===cur.cat).products.find(p=>p.name===b.dataset.p);draw();if(innerWidth<700)res.scrollIntoView({behavior:"smooth",block:"start"})};
   ty.onclick=e=>{const b=e.target.closest("button");if(!b)return;typ=b.dataset.t;draw()};
   draw();window.scrollTo(0,0);if(sel)document.getElementById("mx").scrollIntoView();
+}
+
+// Path to revenue: registration, timelines, parties, costs, third parties.
+// Step rows: [step, what it involves, who (party), time, cost, startMonth, endMonth]
+// Third-party rows: [party, role, when, how it is paid]
+const QUOTE="Quote needed";
+const REGCOMMON=[
+["Company and name","Reserve the name and incorporate (or confirm Soul Agri's existing company covers this activity in its objects)","URSB (online)","1–3 days","UGX 35,000 name + UGX 105,000 (capital ≤ UGX 5M) or 1.5% of nominal capital above that, plus stamp duty"],
+["Tax registration","TIN; register for VAT once taxable turnover passes UGX 150M a year","URA","Same week","Free"],
+["Investment licence","Needed for incentives; mandatory for foreign investors. Minimum capital US$50,000 local / US$250,000 foreign","UIA (eBiz portal)","~48 hours","Free"],
+["Employer registration","NSSF and PAYE for staff","NSSF, URA","1–2 weeks","Free to register; contributions are payroll cost"],
+["Local trading licence","Annual licence for the premises","District / town council","1–2 weeks","Set by the district"],
+["Environmental screening","Project brief (or full ESIA if NEMA requires) for any new building, plant or kiln","NEMA, via a NEMA-certified practitioner","Brief: weeks; full ESIA review ~60–120 working days","NEMA fee + practitioner fee (quote)"],
+["Statutory audit","All companies must have accounts audited by an ICPAU practising auditor; file annual returns","Independent auditor; URSB","Yearly","Audit fee (quote)"]];
+
+const REG={
+nursery:{rev:6,revNote:"First grafted seedlings sell in the first planting season after sowing; pre-orders and deposits can start earlier.",
+steps:[
+["Coffee nursery registration","The National Coffee Act registers nursery operators; inspection of mother garden, shade and hygiene; renewed yearly","MAAIF Coffee Department (former UCDA)","1–2 months","Prescribed annual fee",0,2],
+["Seed merchant registration","Needed to trade seed and planting material; form SR4","MAAIF National Seed Certification Service","1–2 months","UGX 1,000,000; renewal UGX 250,000 a year",0,2],
+["Clean mother stock","Buy certified mother plants and scion wood; record origin","NaCORI / NARO, certified nurseries","1–3 months","Per plant",0,3],
+["Nursery certification inspections","Seed blocks, stool beds and nursery stock inspected under the vegetatively propagated material rules","NSCS inspectors","Each batch","Fees per regulation schedule",2,8],
+["Organic scope","Add the nursery to the estate's organic certificate","Organic certification body","At next annual audit","Part of certifier fee",2,6],
+["First seedlings and sales","Grafting, hardening, sale to growers and programmes","Soul Agri","4–6 months","Operating cost",1,7],
+["Cross-border sales","Phytosanitary certificate per consignment (Kenya, Rwanda, South Sudan)","MAAIF Crop Inspection (ePhyto)","Per shipment","About UGX 5,000 per certificate",7,12]],
+third:[["Agronomist / grafting lead","Varieties, grafting, survival rates","Before first sowing","Salary or retainer"],["Certified mother-stock supplier","Clean, true-to-type material","Start","Per plant"],["Organic certification body","Keeps nursery output certified organic","Yearly","Annual fee"],["Independent auditor (ICPAU)","Statutory audit of accounts","Yearly","Audit fee"]]},
+
+dairy:{rev:9,revNote:"Raw milk can sell within weeks of a licensed herd; premium ghee and yoghurt need product certification first.",
+steps:[
+["Herd sourcing and health","Buy animals with health certificates; movement permits; vaccination plan","District Veterinary Officer; registered vet","1–3 months","Per animal + vet fees",0,3],
+["Dairy farm and premises licence","Register as a milk producer; premises inspected for hygiene before licence","Dairy regulator (DDA functions, now inside MAAIF)","1–2 months","Application + licence fee per dairy regulations",1,3],
+["Processing plant screening","Project brief for the processing room or plant","NEMA, via certified practitioner","1–4 months","NEMA fee + practitioner (quote)",1,5],
+["Processing licence","Licence to process milk products (ghee, yoghurt, paneer)","Dairy regulator (MAAIF)","1–2 months after plant is ready","Annual licence fee per regulations",4,6],
+["Product certification","Product tested against the Uganda standard; permit per product and brand","UNBS","Application review in 3 days; testing and audit weeks","UGX 500,000 a year per product per brand (micro and small firms) + testing",5,9],
+["Organic livestock conversion","Animals and pasture converted under the organic standard","Organic certification body","Conversion period per standard","Part of certifier fee",0,9],
+["Methane credits (optional)","Biodigester or feed-additive project registered as a carbon project","See the Biochar unit steps","12+ months","See Biochar",6,18]],
+third:[["Registered veterinarian","Herd health, records, movement permits","Before purchase","Retainer"],["Accredited dairy lab","Milk and product tests per batch","From first sale","Per test"],["Organic certification body","Organic herd and product claims","Yearly","Annual fee"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+carbon:{rev:15,revNote:"Biochar as a product can sell within months; carbon credits only after audit and first issuance.",
+steps:[
+["Kiln site screening","Project brief for kilns (smoke, safety)","NEMA, via certified practitioner","1–4 months","NEMA fee + practitioner (quote)",0,4],
+["National carbon approval","Request to participate (Form 3) with a Project Idea Note and proof of registration; letter of no objection; entry in the National Carbon Project Register","Ministry of Water and Environment, Climate Change and Carbon Trade Department","Months (est.)","Prescribed fees",0,5],
+["Choose standard and register","Puro.earth or CSI Global C-Sink; Puro's service fee covers certification steps, with no upfront issuance fee","Carbon standard","1–2 months","Standard's service fee",2,4],
+["Measurement system","Feedstock logs, weighing, moisture, kiln photos, lab tests on char","Soul Agri + accredited lab","From day one","Lab tests per batch",3,15],
+["Facility audit (validation)","Independent VVB checks the facility and the method","Accredited VVB (e.g. Earthood, SGS)","2–4 months (est.)","Covered by Puro fee / quote",5,9],
+["Output audit and first issuance","VVB verifies tonnes produced and applied; credits issued","VVB + standard","After first production period","Covered by Puro fee / quote",11,15],
+["Sell credits","Spot sale or forward offtake; progress reports to the Ministry","Buyer / marketplace; MWE","Ongoing","Benefit-sharing per national rules",12,18]],
+third:[["Validation and verification body (VVB)","Independent audit before credits are issued","Before issuance","Via standard or direct quote"],["Carbon standard / registry","Issues and tracks credits","Registration","Service fee"],["Accredited lab","Char carbon content, contaminants","Each batch","Per test"],["Carbon lawyer","Ministry approval, benefit sharing, offtake contract","Start","Fees"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+bio:{rev:12,revNote:"Own-farm use starts at once; sales need registration, which needs local efficacy trials.",
+steps:[
+["Plant screening","Project brief for the fermentation and blending unit","NEMA, via certified practitioner","1–4 months","NEMA fee + practitioner (quote)",0,4],
+["Register as manufacturer","Register the person and premises to make and sell agricultural inputs","Agricultural Chemicals Control Board (MAAIF)","1–3 months","Prescribed fees",1,4],
+["Efficacy trials","Researcher runs trials and compiles a technical report for the board","NARO / university researcher","1–2 seasons (est.)","Trial cost (quote)",2,10],
+["Product registration","Certificate of registration per product and formulation; temporary registration possible","ACCB via its technical committee","After trials","Prescribed fees",9,12],
+["Quality and labels","Batch tests (live count, contaminants); UNBS product certification if required","UNBS / accredited lab","Weeks","UNBS fee + tests",8,12],
+["Dealer launch","Train dealers; demo plots","Soul Agri + agro-dealers","Ongoing","Dealer margin and demos",11,18]],
+third:[["Research partner (NARO / Makerere)","Efficacy trials accepted by the board","Months 2–10","Contract"],["Accredited microbiology lab","Colony counts, purity","Every batch","Per test"],["Regulatory consultant","Dossier for ACCB","Start","Fees"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+ac:{rev:6,revNote:"Fastest route is toll manufacturing in India and selling in East Africa; a Ugandan plant comes after demand is proven.",
+steps:[
+["Toll-manufacturing contract","Agree specs and volumes with an Indian producer","Contract manufacturer","1–2 months","Per tonne",0,2],
+["Import clearance","Import declarations; UNBS import inspection where the product is regulated","URA, UNBS","Per shipment","Duty + inspection",2,5],
+["Buyer trials","Trial lots with utilities, bottlers and mines","Buyers' labs","2–4 months","Samples",2,6],
+["First sales","Sell against certificates of analysis","Soul Agri","From month 6","Margin on traded carbon",5,12],
+["Local plant: ESIA","Industrial carbonisation and activation plant; full ESIA likely","NEMA, via certified practitioner","~60–120 working days review","NEMA fee + ESIA consultant (quote)",9,15],
+["Local plant: licences","Investment licence, workplace registration, UNBS product certification","UIA, OSH department, UNBS","1–3 months","UNBS UGX 500,000/yr per product (micro and small) + tests",14,18]],
+third:[["Process engineer","Kiln and activation design","Before plant","Contract"],["Accredited lab (ISO 17025)","Iodine number, hardness, ash","Every lot","Per test"],["Clearing and forwarding agent","Imports from India","Each shipment","Per shipment"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+export:{rev:4,revNote:"A licensed exporter with ready, certified lots can ship within one season.",
+steps:[
+["Exporter registration","Register with the Export Promotion Board (its certificate is needed for MAAIF export registration)","UEPB","1–2 weeks","Registration fee",0,1],
+["Coffee export licence","Mandatory licence under the National Coffee Act; store must meet standards; renewed yearly","MAAIF Coffee Department","1–2 months","Prescribed annual fee",0,2],
+["Single Window enrolment","Exporters file on the Uganda Electronic Single Window","URA + MAAIF","Days","Free",1,2],
+["Fresh produce registration","Export registration number; pack house and outgrowers inspected; traceability system required","MAAIF Crop Inspection","1–3 months","Inspection fees",0,3],
+["EUDR due diligence certificate","Plot geolocation data supports the EU importer's due diligence","MAAIF (issuing since 15 Oct 2025)","Per lot","Data cost",2,4],
+["Per-shipment papers","Phytosanitary (ePhyto), certificate of origin / EUR.1 or ICO certificate, quality certificate, organic COI in TRACES","MAAIF, UEPB, certifier","Days per shipment","~UGX 5,000 phyto + others",3,12],
+["First shipment","Contract, finance (LC), freight and insurance","Buyer, bank, forwarder, insurer","Per contract","Freight and insurance",3,5]],
+third:[["Freight forwarder","Container booking, Mombasa / Dar logistics","Each shipment","Per shipment"],["Bank (letters of credit)","Secures payment from foreign buyers","Each contract","Bank charges"],["Cargo insurer","Marine and transit cover","Each shipment","Premium"],["Q-grader / cupping lab","Specialty grading for premiums","Each lot","Per sample"],["Organic certification body","TRACES certificate of inspection","Each EU shipment","Fee"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+oils:{rev:8,revNote:"First oil after the still is installed and the first lemongrass cuts are ready; buyers want CoA and SDS first.",
+steps:[
+["Distillation unit screening","Project brief for the still and boiler","NEMA, via certified practitioner","1–4 months","NEMA fee + practitioner (quote)",0,4],
+["Boiler and workplace safety","Register the workplace; inspect the steam boiler","Occupational Safety and Health department","1–2 months","Inspection fees",3,5],
+["Organic scope","Add distillation to the organic certificate","Organic certification body","Next audit","Part of certifier fee",3,6],
+["Lab documentation","GC-MS certificate of analysis per batch; safety data sheet","Accredited lab","2–4 weeks per batch","Per test",5,8],
+["Domestic sales","UNBS product certification if sold in Uganda","UNBS","Weeks","UGX 500,000/yr per product (micro and small) + tests",6,9],
+["Export sales","Export registration; EU buyers handle REACH; IFRA statement","UEPB; importer","1–2 months","Registration + importer costs",6,10]],
+third:[["Accredited GC-MS lab","Oil quality per batch","Every batch","Per test"],["Essential-oil broker / blender","Route to fragrance and flavour buyers","Before first harvest","Commission"],["Organic certification body","Organic oil claim","Yearly","Annual fee"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+tourism:{rev:3,revNote:"Guided day visits can start quickly; rooms come only after building approvals and construction.",
+steps:[
+["Tour operator registration","UTB minimum requirements: URSB certificate, TIN, insured vehicles or a contracted supplier, health and safety policy","Uganda Tourism Board","1–2 months","Registration and licence fee",0,2],
+["Food and safety permits","Food handler certificates; fire safety for guest areas","District health office; fire services","Weeks","Set by the district",0,2],
+["Day visits launch","Tours, tastings, school and corporate days","Soul Agri","From month 3","Operating cost",2,6],
+["Lodge plan approval","Building plans approved","District physical planning committee","1–3 months","Plan fees",4,7],
+["Lodge environmental approval","Project brief for tourism accommodation","NEMA, via certified practitioner","1–4 months","NEMA fee + practitioner (quote)",4,8],
+["Construction","Rooms, kitchen, water and waste systems","Contractor","9–15 months (est.)","Capex",8,20],
+["Accommodation licence","Inspection, registration and licence; optional grading","Uganda Tourism Board","After completion","Licence fee",20,22]],
+third:[["Public liability insurer","Covers guests on a working farm","Before first visitor","Premium"],["Tour operators and DMCs","Bring visitors, especially from India","Launch","Commission"],["Eco-certifier (e.g. Green Key)","Eco label for international operators","After year 1","Fee"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]},
+
+solar:{rev:5,revNote:"Own-use savings start on commissioning; selling water or power to others needs contracts and, for grids, ERA approval.",
+steps:[
+["Water source permits","Borehole drilling permit and water abstraction permit; permit holders meter use, report quarterly and pay annual fees","Directorate of Water Resources Management (MWE)","1–3 months","Permit + annual fees",0,3],
+["Borehole yield test","Confirm safe pumping rate","Hydrogeologist / driller","Weeks","Quote",1,3],
+["Design and procurement","Size panels to daytime loads; certified panels and pumps","EPC installer","1–2 months","Capex",2,4],
+["Commission own-use system","Installation and handover; captive use needs no generation licence at small scale (confirm with ERA)","EPC installer","1 month","Capex",4,5],
+["Supplier pre-qualification","To supply subsidised irrigation under the micro-scale irrigation programme (75% government, 25% farmer)","MAAIF / district local governments","Per programme call","Bid costs",3,7],
+["Mini-grid or power sale","Permit for studies, then licence or certificate of exemption for isolated grids","Electricity Regulatory Authority","Months","ERA fees",8,14]],
+third:[["EPC installer","Design, supply, install","Months 2–5","Contract"],["Hydrogeologist","Water source study","Month 1","Fee"],["O&M contractor","Maintenance and uptime","After commissioning","Annual contract"],["Asset insurer","Theft and damage cover","Commissioning","Premium"],["Independent auditor (ICPAU)","Statutory audit","Yearly","Audit fee"]]}
+};
+const REGREF=[["URSB: business, company and document registration fees","https://ursb.go.ug/business-company-and-document-registration-fees/"],["UIA: investment licence is free of charge","https://ugandainvest.go.ug/?p=5092"],["UIA: minimum capital thresholds","https://ugandainvest.go.ug/?p=6714"],["PwC: Uganda VAT threshold","https://taxsummaries.pwc.com/Uganda/Corporate/Other-taxes"],["IFAC: statutory audit for all companies (Companies Act 2012)","https://www.ifac.org/about-ifac/membership/profile/uganda"],["NEMA: Environmental and Social Assessment Regulations 2020","https://www.nema.go.ug/en/wp-content/uploads/2025/01/National-Environment-Environmental-and-Social-Assessment-Regulations-S.I.-No.-143-of-2020.pdf"],["UNBS: product certification process","https://www.unbs.go.ug//attachments/menus/45/CERT-PC-ID01%20Information%20on%20Product%20Certification%20Process.pdf"],["UNBS: certification fees policy","https://www.unbs.go.ug//attachments/menus/45/CERT-POL-%2001%20Policy%20on%20Certification%20Fees.pdf"]];
+const REGUNITREF={
+nursery:[["MAAIF: seed merchant registration","https://agriculture.go.ug/wp-content/uploads/2023/01/Procedures-for-registration-as-a-Seed-Merchant.pdf"],["MAAIF: manual for vegetatively propagated planting material","https://www.agriculture.go.ug/wp-content/uploads/2023/01/Manual-for-vegetatively-propagated-planting-materials.pdf"]],
+dairy:[["Daily Monitor: DDA now operates under MAAIF","https://www.monitor.co.ug/uganda/special-reports/inside-uganda-s-growing-but-strained-dairy-sector-5097588"],["Dairy (Marketing and Processing) Regulations, licence fees","https://old.ulii.org/ug/legislation/statutory-instrument/2002/200326"]],
+carbon:[["Onyango Advocates: carbon project approval steps","https://onyangoadvocates.com/carbon-credits-markets-and-trading-in-uganda"],["Daily Monitor: national carbon project register","https://www.monitor.co.ug/uganda/news/national/uganda-launches-national-carbon-project-register-at-cop31-5677226"],["Puro.earth: VVB facility audit","https://puro.earth/certified-carbon-credits/fees/fees-example/"]],
+bio:[["Agricultural Chemicals (Control) Act","https://agriculture.go.ug/wp-content/uploads/2019/04/Agricultural-Chemicals-Control-Act-2007.pdf"],["Registration and testing regulations","https://faolex.fao.org/docs/pdf/uga119022.pdf"]],
+export:[["MAAIF: registration for agricultural exports","https://agriculture.go.ug/online-certification"],["Uganda Export Promotion Board: phytosanitary certificate","https://ugandaexports.go.ug/pages/3/obtaining-a-phytosanitary-certificate"],["KAA: National Coffee Act 2021 licensing","https://www.kaa.co.ug/wp-content/uploads/2022/01/KAA-A-REVIEW-OF-THE-NATIONAL-COFFEE-ACT-2021.pdf"],["Bukedde / New Vision: EUDR due diligence certificates","https://www.bukedde.co.ug/business/NV_216509/www.newvision.co.ug"]],
+tourism:[["UTB: tour operator minimum requirements","https://qasystem.utb.go.ug/requirements/minimum-requirements-registration-as-a-tour-operator.pdf"],["UTB: registration and licensing notice","https://utb.go.ug/?p=5939"]],
+solar:[["Auditor General: water abstraction permits","https://wgea.org/wp-content/uploads/formidable/2/summary-regulation-of-the-abstraction-and-discharge-of-water-resources.pdf"],["Get-Invest: ERA permit and licence procedure","https://www.get-invest.eu/fr/market-information/uganda/market-segments/"],["SurgePV: net metering up to 500 kW","https://www.surgepv.com/solar-compliance/uganda"]],
+oils:[],ac:[]};
+function regSection(v){
+  const r=REG[v.id];if(!r)return"";
+  const H=24,pc=m=>Math.min(100,m/H*100);
+  const gantt=`<div class="gt" role="img" aria-label="Timeline of registration steps over ${H} months, first revenue at month ${r.rev}"><div class="gx">${[0,6,12,18,24].map(m=>`<span style="left:${pc(m)}%">M${m}</span>`).join("")}</div>${r.steps.map(s=>`<div class="gr"><span class="gl">${esc(s[0])}</span><span class="gb"><i style="left:${pc(s[5])}%;width:${Math.max(2,pc(s[6])-pc(s[5]))}%"></i><em style="left:${pc(r.rev)}%"></em></span></div>`).join("")}<p class="rv">◆ First revenue ≈ month ${r.rev}. ${esc(r.revNote)}</p></div>`;
+  const refs=[...(REGUNITREF[v.id]||[]),...REGREF];
+  return `<section class="sec panel" id="reg"><div class="sechd"><h2>Path to revenue: registration, timeline, parties and cost</h2><p>Step by step from a go decision to first money in. Months are counted from the go decision; "est." marks our estimate where no official timeline is published. Fees change: confirm with each office before budgeting.</p></div>
+  ${gantt}
+  <div class="scroll"><table class="ly"><thead><tr><th>#</th><th>Step</th><th>What it involves</th><th>Who</th><th>Time</th><th>Cost</th></tr></thead><tbody>${r.steps.map((s,i)=>`<tr><td data-l="#">${i+1}</td><td data-l="Step"><b>${esc(s[0])}</b></td><td data-l="What">${esc(s[1])}</td><td data-l="Who">${esc(s[2])}</td><td data-l="Time">${esc(s[3])}</td><td data-l="Cost">${esc(s[4])}</td></tr>`).join("")}</tbody></table></div>
+  <h3 class="h3">Third parties to engage</h3><p class="mut" style="font-size:14px;margin:0 0 8px">Independent parties that buyers, regulators and lenders expect to see, the normal practice for a business that wants premium buyers and finance.</p>
+  <div class="scroll"><table class="ly"><thead><tr><th>Party</th><th>Role</th><th>When</th><th>How it is paid</th></tr></thead><tbody>${r.third.map(t=>`<tr><td data-l="Party"><b>${esc(t[0])}</b></td><td data-l="Role">${esc(t[1])}</td><td data-l="When">${esc(t[2])}</td><td data-l="Paid">${esc(t[3])}</td></tr>`).join("")}</tbody></table></div>
+  <details class="ax rc"><summary><h3 class="h3" style="display:inline">Company foundation (once, for all units)</h3></summary><p class="mut" style="font-size:14px">Soul Agri likely holds most of these already; check each is current and that the company's objects cover the new activity.</p><div class="scroll"><table class="ly"><thead><tr><th>Step</th><th>What</th><th>Who</th><th>Time</th><th>Cost</th></tr></thead><tbody>${REGCOMMON.map(s=>`<tr><td data-l="Step"><b>${esc(s[0])}</b></td><td data-l="What">${esc(s[1])}</td><td data-l="Who">${esc(s[2])}</td><td data-l="Time">${esc(s[3])}</td><td data-l="Cost">${esc(s[4])}</td></tr>`).join("")}</tbody></table></div></details>
+  <p class="src">Sources: ${refs.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ")}</p></section>`;
 }
 
 function route(){modal.classList.remove("on");ro&&ro.disconnect();const id=decodeURIComponent(location.hash.slice(1)),v=V.find(x=>x.id===id);id==="fertiliser"?fert():id==="labels"||id.startsWith("labels/")?labels(id.slice(7)):v?unit(v):home()}
